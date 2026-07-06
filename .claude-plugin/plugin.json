@@ -1,0 +1,30 @@
+{
+  "name": "incuca-ads",
+  "version": "1.0.0",
+  "description": "Skill de auditoria e otimização de Meta Ads (Facebook, Instagram e Threads) para Claude Code, conforme o padrão aberto Agent Skills. Auditoria de Pixel/CAPI, diversidade de criativos e risco de clustering Entity-ID (Andromeda + GEM + Lattice), estrutura de conta, Advantage+, fase de aprendizado e segmentação — além de tracking server-side, atribuição, alocação de budget, cálculo de PPC, design de A/B test e geração de criativos por IA.",
+  "author": {
+    "name": "Incuca Tech",
+    "url": "https://incuca.net"
+  },
+  "homepage": "https://incuca.net",
+  "repository": "https://github.com/incuca/incuca-ads",
+  "license": "MIT",
+  "keywords": [
+    "agent-skills",
+    "meta-ads",
+    "facebook-ads",
+    "instagram-ads",
+    "advertising-audit",
+    "paid-advertising",
+    "capi",
+    "conversions-api",
+    "advantage-plus",
+    "attribution",
+    "server-side-tracking",
+    "ppc",
+    "ad-optimization",
+    "creative-generation",
+    "claude-code-skill"
+  ],
+  "skills": ["./ads/", "./skills/"]
+}
